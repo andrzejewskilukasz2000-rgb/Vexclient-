@@ -1,0 +1,5 @@
+      - name: Build
+        run: |
+          python tools/make_icon.py
+          pyinstaller --noconfirm --clean --onefile --windowed --name VexClient --icon icon.ico --paths . --collect-all customtkinter --collect-all minecraft_launcher_lib main.py
+          
